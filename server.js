@@ -7,5 +7,5 @@ const port =process.env.PORT || 3000; // Use the PORT environment variable if av
 app.use(express.static("frontend")); 
 
 app.listen(port, function(){
-    console.log("Server is running on port : http://localhost:" + port);
+    console.log("The Server is running on port : http://localhost:" + port);
 }) // write the server to listen on the specified port and log a message when it starts
